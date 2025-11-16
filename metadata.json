@@ -1,0 +1,5 @@
+{
+  "name": "[Spike] JIRA Ticket",
+  "description": "An interactive tool that uses Gemini to analyze a feature request, generate a detailed spike report, and create a list of technical sub-tasks.",
+  "requestFramePermissions": []
+}
